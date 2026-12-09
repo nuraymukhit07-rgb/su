@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Суды үнемдеу</title>
+<meta name="description" content="Үйде, оқу орнында және қоғамдық орындарда суды тиімді пайдалану жолдарын ұсынатын жоба.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="s-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+  <symbol id="s-tap" viewBox="0 0 24 24"><path d="M3 9h10a4 4 0 0 1 4 4v1M3 9V6h7v3M7 6V4M17 17.5s1.3 1.6 1.3 2.5a1.3 1.3 0 0 1-2.6 0c0-.9 1.3-2.5 1.3-2.5z"/></symbol>
+  <symbol id="s-wave" viewBox="0 0 24 24"><path d="M2 9c2.5-3 5-3 7.5 0s5 3 7.5 0 3-2 5 0M2 15c2.5-3 5-3 7.5 0s5 3 7.5 0 3-2 5 0"/></symbol>
+  <symbol id="s-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6"/></symbol>
+  <symbol id="s-school" viewBox="0 0 24 24"><path d="M3 10l9-5 9 5-9 5zM7 12.5V17c0 1 2.2 2 5 2s5-1 5-2v-4.5"/></symbol>
+  <symbol id="s-tree" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M12 14.5V21M9 21h6"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Мазмұнға өту</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Суды үнемдеу, басты бет">
+      <svg class="ic" aria-hidden="true"><use href="#s-drop"/></svg>
+      <span>Суды үнемдеу</span>
+    </a>
+    <nav id="nav" class="nav" aria-label="Негізгі мәзір">
+      <a href="#why">Неге?</a>
+      <a href="#tips">Кеңестер</a>
+      <a href="#steps">Қадамдар</a>
+      <a href="#share">Бөлісіңіз</a>
+    </nav>
+    <div class="tools">
+      <button type="button" id="fontBtn" aria-label="Мәтін өлшемін өзгерту">A+</button>
+      <button type="button" id="contrastBtn" aria-pressed="false" aria-label="Жоғары контраст">
+        <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Мәзірді ашу">
+        <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Суды үнемдеу: әр тамшы маңызды</h1>
+        <p class="lead">Үйде, оқу орнында және қоғамдық орындарда суды тиімді пайдалану жолдары.</p>
+        <a class="btn" href="#tips">Кеңестерді көру</a>
+      </div>
+      <div class="drop-art" aria-hidden="true">
+        <svg viewBox="0 0 200 240" class="big-drop">
+          <defs><clipPath id="dc"><path d="M100 10S30 85 30 150a70 70 0 0 0 140 0C170 85 100 10 100 10z"/></clipPath></defs>
+          <path d="M100 10S30 85 30 150a70 70 0 0 0 140 0C170 85 100 10 100 10z" fill="#38C9E8"/>
+          <g clip-path="url(#dc)">
+            <path d="M0 150c25-18 50-18 75 0s50 18 75 0 50-18 75 0V240H0z" fill="#1E88D6"/>
+            <path d="M0 185c25-14 50-14 75 0s50 14 75 0 50-14 75 0V240H0z" fill="#0F6AB8"/>
+          </g>
+          <path d="M62 120c0-22 14-42 28-60" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none" opacity=".55"/>
+        </svg>
+        <span class="fall f1"></span><span class="fall f2"></span><span class="fall f3"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="why">
+    <div class="wrap narrow">
+      <h2>Неге су үнемдеу керек?</h2>
+      <p>Тұщы су: шектеулі ресурс. Күнделікті кішкентай әдеттер суды үнемдеуге, табиғатты сақтауға және шығынды азайтуға көмектеседі.</p>
+    </div>
+  </section>
+
+  <section class="sec foam" id="tips">
+    <div class="wrap">
+      <h2>Су үнемдеудің кеңестері</h2>
+      <div class="cols">
+        <article class="col a">
+          <svg class="ic" aria-hidden="true"><use href="#s-home"/></svg>
+          <h3>Үйде</h3>
+          <ul>
+            <li>Тіс тазалағанда немесе ыдыс жуғанда кранды жауып қойыңыз</li>
+            <li>Ағып тұрған кран мен унитазды дереу жөндеңіз</li>
+            <li>Кір жуғыш және ыдыс жуғыш машинаны толық жүктеп қосыңыз</li>
+            <li>Душта уақытты қысқартыңыз</li>
+          </ul>
+        </article>
+        <article class="col b">
+          <svg class="ic" aria-hidden="true"><use href="#s-school"/></svg>
+          <h3>Оқу орнында</h3>
+          <ul>
+            <li>Кранға су үнемдегіш саптама орнату</li>
+            <li>Су шығынын тексеретін «жасыл кезекші» тағайындау</li>
+            <li>Сыныпта су үнемдеу сабақтары мен челлендждер өткізу</li>
+            <li>Ағып жатқан жерді әкімшілікке хабарлау</li>
+          </ul>
+        </article>
+        <article class="col c">
+          <svg class="ic" aria-hidden="true"><use href="#s-tree"/></svg>
+          <h3>Қоғамдық орындарда</h3>
+          <ul>
+            <li>Саябақ пен аулада өсімдіктерді таңертең немесе кешке суғару</li>
+            <li>Автоматты немесе сенсорлы крандар қою</li>
+            <li>Көшедегі су ағып жатса, қызметке хабарлау</li>
+            <li>Жуынатын бөлмелерде су үнемдеу ескертулерін ілу</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="steps">
+    <div class="wrap narrow">
+      <h2>Қалай бастауға болады?</h2>
+      <ol class="steps">
+        <li>Су шығынын байқап, жазып отыру</li>
+        <li>Ағып жатқан жерлерді жөндеу</li>
+        <li>Жаңа әдеттерді күнделікті өмірге енгізу</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec foam" id="share">
+    <div class="wrap narrow">
+      <h2>Бөлісіңіз</h2>
+      <form id="form" novalidate>
+        <label for="name">Аты-жөні</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <span class="err" id="nameErr"></span>
+        <label for="email">Электрондық пошта</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <span class="err" id="emailErr"></span>
+        <label for="msg">Өз кеңесіңіз</label>
+        <textarea id="msg" name="msg" rows="4" required></textarea>
+        <span class="err" id="msgErr"></span>
+        <button class="btn" type="submit">Жіберу</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">© 2026 Суды үнемдеу жобасы</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
